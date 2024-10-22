@@ -20,7 +20,7 @@ Por tanto, a arquitetura REST é constantemente comparada a outras, como a Arqui
 
 A arquitetura REST transformou a criação de sistemas distribuídos, proporcionando uma metodologia simples, expansível e eficaz para a elaboração de APIs. Os seus princípios, como a comunicação stateless, a utilização de verbos HTTP e a cacheabilidade, tornam o REST a opção perfeita para a elaboração de serviços web contemporâneos. A sua habilidade de interoperabilidade e simplificar a integração entre diversos sistemas fez dela a opção preferencial para programadores que desejam desenvolver APIs robustas e eficientes. A simplicidade do REST é seu ponto forte, o que favorece sua ampla implementação em vários campos da tecnologia.
 
-4. **REFERÊNCIAS BIBLIOGRÁFICAS**
+4 **REFERÊNCIAS BIBLIOGRÁFICAS**
 
 FIELDING, Roy T. Architectural Styles and the Design of Network-based Software Architectures. Tese de doutorado. Universidade da Califórnia, 2000.
 
