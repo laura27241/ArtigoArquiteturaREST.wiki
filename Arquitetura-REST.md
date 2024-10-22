@@ -1,8 +1,8 @@
-1. **Introdução**
+1 **INTRODUÇÃO**
 
 A Arquitetura REST está se tornando cada vez mais popular no desenvolvimento de sistemas web, servindo como alicerce para a criação de APIs. A arquitetura REST foi criada por Roy Fielding em sua tese de doutorado em 2000, é notável pela sua simplicidade e eficácia na interação entre clientes e servidores. Neste artigo, vamos explorar as bases teóricas, suas particularidades e vantagens, em fundamentos literários e práticas de mercado.
 
-2. **Fundamentação Teórica**
+2 **FUNDAMENTAÇÃO TEÓRICA**
 
 A arquitetura REST emprega uma série de princípios que possibilitam a comunicação entre sistemas de maneira suave e eficiente, empregando o protocolo HTTP. Segundo Fielding, o REST é uma arquitetura para sistemas distribuídos que valoriza a escalabilidade e a flexibilidade, utilizando extensivamente verbos HTTP, como GET, POST, PUT e DELETE.
 
@@ -16,11 +16,11 @@ A uniformidade da interface é outro elemento crucial do REST, assegurando que o
 
 Por tanto, a arquitetura REST é constantemente comparada a outras, como a Arquitetura SOAP. No SOAP, o protocolo XML é usado para a troca de mensagens, enquanto o REST é mais descomplicado e versátil, empregando JSON ou XML como formatos de dados. Segundo Martin, as APIs RESTful são mais fáceis de implementar e apresentam um desempenho melhor em situações onde a rapidez e a simplicidade são essenciais.
 
-3. **Conclusão**
+3 **CONCLUSÃO**
 
 A arquitetura REST transformou a criação de sistemas distribuídos, proporcionando uma metodologia simples, expansível e eficaz para a elaboração de APIs. Os seus princípios, como a comunicação stateless, a utilização de verbos HTTP e a cacheabilidade, tornam o REST a opção perfeita para a elaboração de serviços web contemporâneos. A sua habilidade de interoperabilidade e simplificar a integração entre diversos sistemas fez dela a opção preferencial para programadores que desejam desenvolver APIs robustas e eficientes. A simplicidade do REST é seu ponto forte, o que favorece sua ampla implementação em vários campos da tecnologia.
 
-4. **Referências Bibliográficas**
+4. **REFERÊNCIAS BIBLIOGRÁFICAS**
 
 FIELDING, Roy T. Architectural Styles and the Design of Network-based Software Architectures. Tese de doutorado. Universidade da Califórnia, 2000.
 
