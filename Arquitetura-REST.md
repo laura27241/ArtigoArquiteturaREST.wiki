@@ -4,7 +4,7 @@ A Arquitetura REST está se tornando cada vez mais popular no desenvolvimento de
 
 2 **FUNDAMENTAÇÃO TEÓRICA**
 
-A arquitetura REST emprega uma série de princípios que possibilitam a comunicação entre sistemas de maneira suave e eficiente, empregando o protocolo HTTP. Segundo Fielding, o REST é uma arquitetura para sistemas distribuídos que valoriza a escalabilidade e a flexibilidade, utilizando extensivamente verbos HTTP, como GET, POST, PUT e .
+A arquitetura REST emprega uma série de princípios que possibilitam a comunicação entre sistemas de maneira suave e eficiente, empregando o protocolo HTTP. Segundo Fielding, o REST é uma arquitetura para sistemas distribuídos que valoriza a escalabilidade e a flexibilidade, utilizando extensivamente verbos HTTP, como GET, POST, PUT e DELETE.
 
 O conceito fundamental do REST é o uso de recursos. Cada recurso possui um URI, e os diversos verbos HTTP são empregados para manipular esses recursos. Um recurso pode ser qualquer entidade em um sistema, seja um cliente, um produto ou uma solicitação. Com essa estratégia, a API REST proporciona uma estrutura nítida para as operações de CRUD.
 
